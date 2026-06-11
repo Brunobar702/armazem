@@ -1,0 +1,6 @@
+{
+  "name": "Armazém das Águas",
+  "description": "Gerenciador completo de estoque de galões, pedidos de clientes e controle de funcionários para distribuidoras de água.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
